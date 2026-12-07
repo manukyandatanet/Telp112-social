@@ -1,0 +1,10 @@
+{"tag": "ASENWARE · ՀԱՎԱՍՏԱԳԻՐ",
+ "scenes": [
+  {"type": "hero", "dur": 2.8, "photo": "2026-11/asenware/FP200_front_w.jpg", "kicker": "Պաշտոնապես", "title": "Լիազորված *գործընկեր", "sub": "TELP112-ը Asenware-ի լիազորված գործընկերն է Հայաստանում", "spin": 3},
+  {"type": "badges", "dur": 2.6, "photo": "2026-11/asenware/D138_front_w.jpg", "kicker": "Asenware-ի հավաստագիր", "title": "Թիվ *P20261207A", "badges": ["2026–2027"]},
+  {"type": "tip", "dur": 2.4, "num": "01", "kicker": "Ներառում է", "title": "Ազդարարում", "sub": "Հասցեային և ոչ հասցեային հրդեհային ազդարարում", "icon": "bell-ring"},
+  {"type": "tip", "dur": 2.4, "num": "02", "kicker": "Ներառում է", "title": "Գազային", "sub": "Գազային հրդեհաշիջման համակարգեր", "icon": "cylinder"},
+  {"type": "tip", "dur": 2.4, "num": "03", "kicker": "Ներառում է", "title": "Հրդեհաշիջում", "sub": "Հրդեհաշիջման համակարգեր", "icon": "fire-extinguisher"},
+  {"type": "tip", "dur": 2.4, "num": "04", "kicker": "Գործում է", "title": "Մինչև 2027", "sub": "2026-12-01-ից մինչև 2027-12-01", "icon": "calendar-check"},
+  {"type": "end", "dur": 2.8, "title": "Asenware-ի պաշտոնական ներկայացուցիչը Հայաստանում", "phone": "+374 96 112141", "web": "www.telp112.am"}
+ ]}
