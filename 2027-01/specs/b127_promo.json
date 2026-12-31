@@ -1,0 +1,9 @@
+{"tag": "ASENWARE · AW-B127AH",
+ "scenes": [
+  {"type": "hero", "dur": 2.8, "photo": "2027-01/asenware/B127_front_w.jpg", "kicker": "Օրվա ապրանքը", "title": "Հոսանքը չկա, *համակարգը՝ կա", "sub": "AW-B127AH՝ 12 Վ, 7 Ah կնքված կապարաթթվային մարտկոց", "spin": 3},
+  {"type": "feature", "dur": 2.5, "photo": "2027-01/asenware/B127_angle_w.jpg", "kicker": "01 · Կառուցվածք", "title": "Կնքված կորպուս", "sub": "ABS պլաստիկ կորպուս և կափարիչ, անվտանգության փական", "spin": -3},
+  {"type": "stat", "dur": 2.5, "photo": "2027-01/asenware/B127_front_w.jpg", "kicker": "02 · Տարողություն", "value": 7, "unit": "Ah", "sub": "Անվանական տարողություն՝ 12 Վ, 25°C-ում (20 ժամյա ռեժիմ)", "spin": 2},
+  {"type": "stat", "dur": 2.5, "photo": "2027-01/asenware/B127_angle2_w.jpg", "kicker": "03 · Ծառայություն", "value": 3, "unit": "տարի", "sub": "Ծառայության ժամկետ բուֆերային լիցքավորման ռեժիմում՝ 25°C-ում", "spin": -2},
+  {"type": "feature", "dur": 2.5, "photo": "2027-01/asenware/B127_angle_w.jpg", "kicker": "04 · Չափսեր", "title": "151 × 65 × 100 մմ", "sub": "Քաշը՝ մոտ 2.08 կգ, աշխատում է −15…50°C լիցքաթափման ռեժիմում", "spin": 3},
+  {"type": "end", "dur": 2.8, "title": "Asenware-ի պաշտոնական ներկայացուցիչը Հայաստանում", "phone": "+374 96 112141", "web": "www.telp112.am"}
+ ]}
